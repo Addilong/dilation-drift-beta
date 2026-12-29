@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Dilation Drift Beta</title>
+<meta name="claude:search" content="Download-Seite für die Beta des Weltraumspiels Dilation Drift. Beta-Tester laden hier die Windows-Version herunter und lesen, wie sie das Spiel entpacken und starten. Dunkelviolette Galaxie mit großer Uhr, Bilder aus dem Spiel.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Fracht zwischen den Sternen. Bezahlt wird in Zeit. Lade die Beta für Windows herunter.">
+<meta property="og:title" content="Dilation Drift: Beta für Windows">
+<meta property="og:description" content="Fracht zwischen den Sternen. Bezahlt wird in Zeit.">
+<style>
+@font-face{font-family:"Noto Serif";src:url(fonts/noto-serif.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Open Sans";src:url(fonts/open-sans.woff2) format("woff2");font-weight:300 800;font-display:swap}
+:root{color-scheme:dark;--night:#120c2b;--deep:#0a0719;--violet:#3a2a80;--ink:#f3eeff;--soft:#c9bfe8;--amber:#ffb84d;--teal:#80ffcc}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.6 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif",Georgia,serif;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,42px);font-weight:700}
+h3{font-size:21px;font-weight:650}
+p{margin:0;max-width:62ch}
+img{display:block;width:100%;height:auto}
+a{color:var(--amber)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(56px,8vw,96px)}
+
+.hero{min-height:min(100svh,860px);display:grid;align-items:center;padding-block:48px;background:var(--deep) url(img/hero.jpg) 30% 40%/cover}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px)}
+.lead{grid-column:2;display:grid;gap:22px;justify-items:start}
+h1{font-size:clamp(46px,6.4vw,76px);font-weight:800;letter-spacing:.03em;line-height:1;text-shadow:0 2px 0 #1b1150,0 0 28px #1b1150}
+.tag{font-size:20px;text-shadow:0 1px 10px #1b1150}
+.btn{display:inline-flex;flex-direction:column;justify-content:center;min-height:64px;padding:12px 30px;border-radius:6px;background:var(--amber);color:#241503;font-weight:750;font-size:20px;line-height:1.25;text-decoration:none;box-shadow:0 8px 30px #0a071999}
+.btn small{font-size:14px;font-weight:600}
+.btn:hover{background:#ffcb7a}
+.hint{background:#0a0719e0;border-radius:6px;padding:12px 16px;font-size:15px;max-width:44ch}
+.phone{display:none}
+.copy{font:600 16px "Open Sans",system-ui,sans-serif;min-height:44px;margin-top:10px;padding:8px 16px;border:1px solid var(--amber);border-radius:6px;background:none;color:var(--amber);cursor:pointer}
+
+.start{background:var(--violet)}
+.steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.steps li{display:grid;gap:14px;align-content:start}
+.pic{height:210px;border-radius:8px;background:var(--deep);display:grid;place-items:center;padding:18px;font-size:14px}
+.file{display:grid;gap:8px;width:100%;max-width:270px}
+.file div{padding:8px 12px;border-radius:4px;background:#241a4d;overflow-wrap:anywhere}
+.file .on{background:var(--amber);color:#241503;font-weight:700}
+.file .in{margin-left:22px}
+.ss{background:#1665b8;color:#fff;width:100%;max-width:290px;height:174px;padding:14px;display:flex;flex-direction:column;gap:6px;font-size:13px;line-height:1.35}
+.ss strong{font-size:16px;font-weight:600}
+.ss u{align-self:start;outline:2px solid var(--amber);outline-offset:3px;margin-top:6px}
+.ss span{align-self:end;margin-top:auto;border:2px solid var(--amber);padding:4px 10px}
+.safe{margin-top:36px;color:#e4dcff}
+
+.game{background:var(--night)}
+.route{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,64px);align-items:center}
+.route div,.pair div{display:grid;gap:14px}
+.shot{border-radius:8px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,48px);margin-top:clamp(40px,6vw,72px)}
+.pair img{aspect-ratio:1080/420;object-fit:cover}
+
+.help{background:var(--amber);color:#241503}
+.help .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(28px,6vw,80px);align-items:center}
+.help p{margin-top:16px;font-size:18px}
+.help .card{max-width:250px;justify-self:end;border-radius:10px;transform:rotate(3deg);box-shadow:0 14px 34px #24150366}
+
+.tech{background:var(--deep)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,80px)}
+dl{margin:22px 0 0;display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px 16px}
+dt{color:var(--soft)}dd{margin:0}
+.news{margin:22px 0 0;padding-left:1.1em;display:grid;gap:10px}
+.news li::marker{color:var(--teal)}
+.end{margin-top:56px;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center}
+.sum{margin-top:40px;font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+footer{background:var(--deep);padding:0 0 40px;color:var(--soft);font-size:15px}
+
+@media(max-width:820px){
+.hero{align-items:end;min-height:min(100svh,820px);background:linear-gradient(#120c2b00 25%,#120c2b 62%),var(--night) url(img/hero.jpg) 36% 0/auto 63% no-repeat}
+.hero .wrap,.route,.cols,.steps,.pair{grid-template-columns:minmax(0,1fr)}
+.lead{grid-column:1;gap:16px}
+.phone{display:block}
+.pic{height:200px}
+.help .wrap{grid-template-columns:minmax(0,1fr)}
+.help .card{justify-self:center}
+dl{grid-template-columns:7.5em minmax(0,1fr)}
+}
+@media(max-width:480px){.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap"><div class="lead">
+<h1>Dilation Drift</h1>
+<p class="tag">Fracht zwischen den Sternen. Bezahlt wird in Zeit.</p>
+<a class="btn" data-dl href="download/DilationDrift-Beta-0.2.0.zip">Beta herunterladen<small>Version 0.2.0 für Windows, 54,5 MB</small></a>
+<p class="hint" data-note hidden>Vorschau: Der Download wird aktiv, sobald die Seite veröffentlicht ist.</p>
+<div class="hint phone">Das Spiel läuft nur auf einem Windows-PC. Öffne diese Seite am besten dort.<br><button class="copy" type="button">Link kopieren</button></div>
+</div></div></header>
+
+<main>
+<section class="start"><div class="wrap">
+<h2>In drei Schritten im All</h2>
+<ol class="steps">
+<li><div class="pic" aria-hidden="true"><div class="file"><div class="on">DilationDrift-Beta-0.2.0.zip</div><div class="in">Alle extrahieren …</div></div></div>
+<h3>ZIP entpacken</h3><p>Klicke mit der rechten Maustaste auf die Datei und wähle „Alle extrahieren“. Starte das Spiel nicht direkt aus der ZIP heraus.</p></li>
+<li><div class="pic" aria-hidden="true"><div class="file"><div>DilationDrift-Beta-0.2.0</div><div class="in on">DilationDrift.exe</div><div class="in">Readme.txt</div></div></div>
+<h3>DilationDrift.exe öffnen</h3><p>Eine Installation ist nicht nötig. Lass alle Dateien im Ordner zusammen, denn dort liegt auch dein Spielstand.</p></li>
+<li><div class="pic" aria-hidden="true"><div class="ss"><strong>Der Computer wurde durch Windows geschützt</strong><u>Weitere Informationen</u><span>Trotzdem ausführen</span></div></div>
+<h3>Windows-Hinweis bestätigen</h3><p>Beim ersten Start erscheint wahrscheinlich ein blaues Fenster. Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.</p></li>
+</ol>
+<p class="safe">Windows zeigt den Hinweis, weil das Spiel noch nicht mit einem kostenpflichtigen Zertifikat signiert ist. Ein Virenfund ist das nicht. Blockiert dein Virenscanner die Datei, schalte ihn bitte nicht ab, sondern melde dich bei mir.</p>
+</div></section>
+
+<section class="game"><div class="wrap">
+<div class="route">
+<div><h2>Je schneller du fliegst, desto weniger altert deine Crew</h2>
+<p>Du bringst Fracht von Stern zu Stern. Tempo spart deiner Crew Lebensjahre, kostet aber Treibstoff und erhöht das Risiko.</p>
+<p>Draußen vergehen trotzdem Jahrzehnte. Wer zu Hause wartet, wird älter, während ihr unterwegs seid.</p></div>
+<img class="shot" src="img/route.jpg" width="1000" height="850" alt="Sternkarte mit geplanter Route nach Tiefgrund. Die Balken zeigen 3,1 Jahre Crewzeit und 16,5 Jahre Weltzeit.">
+</div>
+<div class="pair">
+<div><img class="shot" src="img/crew.jpg" width="1080" height="420" loading="lazy" alt="Crewauswahl mit den Porträts von Ilka Brandt, Tomás Reyes und Juna Varga"><h3>Stell deine Crew zusammen</h3><p>Jede Person bringt eine Fähigkeit, eine Schwäche und jemanden mit, der zurückbleibt.</p></div>
+<div><img class="shot" src="img/dock.jpg" width="1090" height="410" loading="lazy" alt="Drei Raumschiffe im Raumdock, das größte ist noch gesperrt"><h3>Wähle dein Schiff</h3><p>Kolibri und Albatros stehen bereit. Den Wal schaltest du mit 14.000 Punkten in einem Run frei.</p></div>
+</div>
+</div></section>
+
+<section class="help"><div class="wrap">
+<div><h2>Deine ehrliche Meinung hilft am meisten</h2>
+<p>Das ist eine sehr frühe Fassung mit Fehlern, Ecken und Kanten. Sag ruhig, was dich stört, was dich langweilt und was dir gefällt.</p>
+<p>Nach deinen ersten drei beendeten Runs erscheint im Spiel ein kurzer Bewertungsbogen. Er ist freiwillig und überträgt weder Namen noch E-Mail-Adresse, nur deine Antworten und Spieldaten wie Schiff, Crew, Punkte und Spieldauer.</p></div>
+<img class="card" src="img/ereignis.jpg" width="338" height="464" loading="lazy" alt="Ereigniskarte aus dem Spiel: Ein Händler auf Gegenkurs bietet Treibstoff zu Wucherpreisen an">
+</div></section>
+
+<section class="tech"><div class="wrap">
+<div class="cols">
+<div><h2>Das braucht dein PC</h2><dl>
+<dt>System</dt><dd>Windows 10 oder 11, 64 Bit</dd>
+<dt>Prozessor</dt><dd>64 Bit mit SSE4.2, etwa Intel Core i3 der 2. Generation oder AMD FX</dd>
+<dt>Grafik</dt><dd>Vulkan 1.0 oder DirectX 12, etwa Intel HD 510, GeForce GTX 650 oder Radeon HD 7000</dd>
+<dt>Speicher</dt><dd>4 GB RAM, 300 MB frei</dd>
+<dt>Bildschirm</dt><dd>ab 1280 × 720, besser 1600 × 900</dd>
+<dt>Internet</dt><dd>nur zum Senden des Bewertungsbogens</dd></dl>
+<p style="margin-top:22px">Bleibt der Bildschirm schwarz, aktualisiere zuerst den Grafiktreiber.</p></div>
+<div><h2>Neu in 0.2.0</h2><ul class="news">
+<li>Das Schiff beschleunigt, fliegt und bremst. Du wählst Schub und Tempo bis 0,999 c.</li>
+<li>Der Routenplaner zeigt, wie viel Puffer bis zur Lieferfrist bleibt.</li>
+<li>Zwei Personen spielen abwechselnd an einem Rechner.</li>
+<li>Im Raumdock stehen neue 3D-Schiffe, und angeheuerte Crew hat neue Porträts.</li>
+<li>Quartiermeisterin und Wal lassen sich freischalten.</li></ul>
+<p style="margin-top:22px">Du hast noch 0.1.0? Entpacke die neue Version in einen eigenen Ordner. Sie beginnt mit leerem Spielstand.</p></div>
+</div>
+<div class="end"><a class="btn" data-dl href="download/DilationDrift-Beta-0.2.0.zip">Beta herunterladen<small>Version 0.2.0 für Windows, 54,5 MB</small></a><p class="hint" data-note hidden>Vorschau: Der Download ist noch nicht aktiv.</p></div>
+<p class="sum">SHA-256 der ZIP-Datei, falls du sie prüfen möchtest: 6cee9c3288a6a91fae18709b9450bfda1feeaf29c49d9a98b2ee427cfc88cfc9</p>
+</div></section>
+</main>
+<footer><div class="wrap">Dilation Drift, ein Spiel von Dont Touch Entertainment</div></footer>
+<script>
+{
+// true = Vorschau ohne aktiven Download, false = veröffentlichte Seite
+const PREVIEW=false;
+if(PREVIEW){
+  document.querySelectorAll('[data-note]').forEach(n=>n.hidden=false);
+  document.querySelectorAll('[data-dl]').forEach(a=>{a.removeAttribute('href');a.setAttribute('aria-disabled','true')});
+}
+const c=document.querySelector('.copy');
+c.addEventListener('click',()=>{const url=location.href.split('#')[0];
+  Promise.resolve().then(()=>navigator.clipboard.writeText(url)).then(()=>c.textContent='Link kopiert',()=>c.textContent='Bitte die Adresse oben im Browser kopieren')});
+}
+</script>
+</body>
+</html>
